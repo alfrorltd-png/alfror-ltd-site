@@ -582,7 +582,7 @@
     document.querySelectorAll('.view').forEach(function (v) { v.classList.remove('on'); });
     var target = document.getElementById('view-' + view) || document.getElementById('view-home');
     target.classList.add('on');
-    window.scrollTo({ top: 0 });
+    if (window.scrollY > 0) window.scrollTo({ top: 0 });
     if (view === 'shop') renderShop();
     if (view === 'checkout') renderCheckout();
     syncActiveNav();
