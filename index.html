@@ -4,20 +4,54 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="color-scheme" content="light dark" />
-  <meta name="description" content="ALFROR LTD — Everyday essentials for home, office, garden and everyday life. Seven departments, one UK store. Catalogue preview now open." />
+  <meta name="theme-color" content="#0B2545" />
+  <meta name="description" content="ALFROR LTD — Discover practical products for your home, workspace and everyday life across seven British-curated departments. Catalogue preview now open." />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="ALFROR LTD — Home, Office &amp; Everyday Essentials" />
-  <meta property="og:description" content="Discover useful finds for your kitchen, workspace, garden and everyday life — all in one convenient UK store across seven practical departments." />
-  <meta property="og:image" content="assets/images/hero/hero-kitchen.jpg" />
-  <meta property="og:url" content="https://alfror.com/" />
-  <link rel="canonical" href="https://alfror.com/" />
-  <link rel="icon" type="image/png" href="assets/images/brand/favicon.png" />
-  <link rel="apple-touch-icon" href="assets/images/brand/favicon.png" />
-  <title>ALFROR LTD — Home, Office &amp; Everyday Essentials</title>
+  <meta property="og:site_name" content="ALFROR LTD" />
+  <meta property="og:title" content="ALFROR LTD — Everyday Essentials. Beautifully Selected." />
+  <meta property="og:description" content="Discover practical products for your home, workspace and everyday life across seven British-curated departments." />
+  <meta property="og:image" content="https://www.alfror.com/assets/images/hero/hero-og.jpg" />
+  <meta property="og:url" content="https://www.alfror.com/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="https://www.alfror.com/" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/brand/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="48x48" href="assets/images/brand/favicon-48.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/brand/apple-touch-icon.png" />
+  <title>ALFROR LTD — Everyday Essentials. Beautifully Selected.</title>
+  <link rel="preload" as="image" href="assets/images/hero/hero-kitchen.webp" imagesrcset="assets/images/hero/hero-kitchen-640w.webp 640w, assets/images/hero/hero-kitchen-1024w.webp 1024w, assets/images/hero/hero-kitchen.webp 1376w" imagesizes="(max-width: 760px) 100vw, 48vw" fetchpriority="high" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" /></noscript>
   <link rel="stylesheet" href="css/styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "ALFROR LTD",
+        "alternateName": "ALFROR",
+        "url": "https://www.alfror.com/",
+        "logo": "https://www.alfror.com/assets/images/brand/alfror-logo.png",
+        "email": "alfrorltd@gmail.com",
+        "telephone": "+44 7482 789768",
+        "areaServed": "GB"
+      },
+      {
+        "@type": "WebSite",
+        "name": "ALFROR LTD",
+        "url": "https://www.alfror.com/",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://www.alfror.com/#search/{search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      }
+    ]
+  }
+  </script>
+  <script type="application/ld+json" id="ldDynamic">{}</script>
   <script defer src="js/catalog.js"></script>
   <script defer src="js/app.js"></script>
 </head>
@@ -26,53 +60,53 @@
 
   <div class="strip">
     <div class="wrap">
-      <span>Catalogue preview now open <span class="dot">•</span> Prices confirmed at launch — no hidden charges, ever</span>
-      <span><a href="mailto:alfrorltd@gmail.com">alfrorltd@gmail.com</a> &nbsp;·&nbsp; <a href="tel:+447482789768">+44 7482 789768</a></span>
+      <span>Catalogue preview now open <span class="dot" aria-hidden="true">•</span> Prices confirmed at launch — no hidden charges, ever</span>
+      <span><a href="mailto:alfrorltd@gmail.com">alfrorltd@gmail.com</a> <span class="sep" aria-hidden="true">·</span> <a href="tel:+447482789768">+44 7482 789768</a></span>
     </div>
   </div>
 
-  <header class="site">
+  <header class="site glass-frosted">
     <div class="wrap">
       <div class="hrow">
         <button class="hbtn burger" id="burgerBtn" type="button" aria-label="Open menu" aria-controls="drawer" aria-expanded="false">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
         </button>
         <button class="logo-btn" data-nav="home" type="button" aria-label="ALFROR LTD — home">
-          <img src="assets/images/brand/alfror-logo.png" alt="ALFROR LTD logo" />
+          <img src="assets/images/brand/alfror-logo-320w.webp" srcset="assets/images/brand/alfror-logo-320w.webp 320w, assets/images/brand/alfror-logo-640w.webp 640w" sizes="140px" width="71" height="48" alt="ALFROR LTD logo" />
         </button>
         <div class="searchbox" role="search">
           <input id="searchInput" type="search" placeholder="Search storage boxes, notebooks, garden tools…" aria-label="Search products" autocomplete="off" />
           <button class="go" id="searchGo" type="button">Search</button>
-          <div class="suggest" id="suggest" role="listbox" aria-label="Search suggestions"></div>
+          <div class="suggest glass-frosted" id="suggest" role="listbox" aria-label="Search suggestions"></div>
         </div>
         <div class="hactions">
           <button class="hbtn" id="wishBtn" type="button" aria-label="Wishlist">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.7-9C.7 8.9 2.4 5 5.9 5c2 0 3.4 1.1 4.1 2.4h4c.7-1.3 2.1-2.4 4.1-2.4 3.5 0 5.2 3.9 3.6 7-2.2 4.4-9.7 9-9.7 9z" transform="scale(.92) translate(1,0)"/></svg>
-            <span class="lbl">Wishlist</span><span class="count" id="wishCount" hidden>0</span>
+            <span class="lbl">Wishlist</span><span class="count glass-liquid" id="wishCount" hidden>0</span>
           </button>
           <button class="hbtn" id="basketBtn" type="button" aria-label="Basket" aria-controls="bDrawer" aria-expanded="false">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 8h15l-1.5 9h-12z"/><path d="M6 8L5 3H2"/><circle cx="9" cy="20" r="1.6"/><circle cx="17" cy="20" r="1.6"/></svg>
-            <span class="lbl">Basket</span><span class="count" id="basketCount" hidden>0</span>
+            <span class="lbl">Basket</span><span class="count glass-liquid" id="basketCount" hidden>0</span>
           </button>
         </div>
       </div>
       <div class="searchbox mob" role="search">
         <input id="searchInputM" type="search" placeholder="Search products…" aria-label="Search products" autocomplete="off" />
         <button class="go" id="searchGoM" type="button">Search</button>
-        <div class="suggest" id="suggestM" role="listbox" aria-label="Search suggestions"></div>
+        <div class="suggest glass-frosted" id="suggestM" role="listbox" aria-label="Search suggestions"></div>
       </div>
       <nav class="cats" aria-label="Categories">
-        <div class="wrap" id="catNav"></div>
+        <div class="wrap-nav" id="catNav"></div>
       </nav>
     </div>
   </header>
 
   <div class="drawer" id="drawer" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Navigation menu">
     <div class="scrim" data-close-drawer></div>
-    <div class="panel">
+    <div class="panel glass-frosted">
       <div class="drawer-head">
-        <span class="drawer-logo"><img src="assets/images/brand/alfror-logo.png" alt="ALFROR LTD" /></span>
-        <button class="x static" type="button" data-close-drawer aria-label="Close menu">✕</button>
+        <span class="drawer-logo"><img src="assets/images/brand/alfror-logo-320w.webp" width="65" height="44" alt="ALFROR LTD" /></span>
+        <button class="x static glass-liquid" type="button" data-close-drawer aria-label="Close menu">✕</button>
       </div>
       <div id="drawerLinks"></div>
       <p class="drawer-contact">Questions? Email <a href="mailto:alfrorltd@gmail.com">alfrorltd@gmail.com</a><br />or call <a href="tel:+447482789768">+44 7482 789768</a></p>
@@ -82,35 +116,62 @@
   <main id="main">
     <!-- ============ HOME ============ -->
     <div class="view on" id="view-home">
-      <div class="hero">
+      <section class="hero" aria-label="ALFROR LTD Introduction">
+        <div class="hero-glow" aria-hidden="true"></div>
         <div class="wrap">
-          <div>
-            <h1>Everyday Essentials for <span class="hl">Home, Work</span> &amp; Beyond</h1>
-            <p>Discover useful finds for your kitchen, workspace, garden and everyday life — all in one convenient UK store, across seven practical departments.</p>
+          <div class="hero-copy">
+            <span class="hero-pill glass-crystal"><span class="dot-live" aria-hidden="true"></span> UK Catalogue Preview · Pre-Launch</span>
+            <h1>Everyday Essentials. <span class="hl">Beautifully Selected.</span></h1>
+            <p class="hero-sub">Discover practical products for your home, workspace and everyday life — across seven British-curated departments.</p>
             <div class="cta">
               <button class="btn btn-primary" type="button" data-nav="shop">Shop All Products</button>
-              <button class="btn btn-ghost" type="button" id="heroCats">Browse Categories</button>
+              <button class="btn btn-glass-hero glass-crystal" type="button" id="heroCats">Browse Categories</button>
             </div>
             <div class="stats">
-              <div><b>7</b><span>Departments</span></div>
-              <div><b>35</b><span>Launch products previewed</span></div>
-              <div><b>£ GBP</b><span>UK store, UK support</span></div>
+              <div class="stat-card glass-dark"><b>7</b><span>Departments</span></div>
+              <div class="stat-card glass-dark"><b>35</b><span>Launch products previewed</span></div>
+              <div class="stat-card glass-dark"><b>£ GBP</b><span>UK store, UK support</span></div>
             </div>
           </div>
-          <figure><img src="assets/images/hero/hero-kitchen.jpg" alt="Bright, organised kitchen shelves with bowls, jars and everyday home essentials" /></figure>
+          <div class="hero-media">
+            <figure class="hero-figure">
+              <img
+                src="assets/images/hero/hero-kitchen.webp"
+                srcset="assets/images/hero/hero-kitchen-640w.webp 640w, assets/images/hero/hero-kitchen-1024w.webp 1024w, assets/images/hero/hero-kitchen.webp 1376w"
+                sizes="(max-width: 760px) 100vw, 48vw"
+                width="1376"
+                height="768"
+                fetchpriority="high"
+                decoding="async"
+                alt="Sunlit contemporary British kitchen and oak shelving with stoneware bowls, glass pantry jars, woven storage basket and brass desk lamp"
+              />
+            </figure>
+            <div class="hero-float glass-crystal">
+              <span class="hf-kicker">Honest Launch Preview</span>
+              <strong>Reserve items now · Prices confirmed by email before payment</strong>
+            </div>
+          </div>
         </div>
-      </div>
+      </section>
 
       <section class="block wrap" id="catSection">
         <div class="sec-head">
-          <div><h2>Shop by Category</h2><p>Seven departments covering the things your home and workday actually need.</p></div>
+          <div>
+            <span class="sec-eyebrow">Departments</span>
+            <h2>Shop by Category</h2>
+            <p>Seven departments covering the things your home and workday actually need.</p>
+          </div>
         </div>
         <div class="cat-grid" id="catGrid"></div>
       </section>
 
       <section class="block wrap">
         <div class="sec-head">
-          <div><h2>Featured Products</h2><p>A first look at the launch range. Every item is marked Coming Soon until stock and pricing are confirmed.</p></div>
+          <div>
+            <span class="sec-eyebrow">Curated Highlights</span>
+            <h2>Featured Products</h2>
+            <p>A first look at the launch range. Every item is marked Coming Soon until stock and pricing are confirmed.</p>
+          </div>
           <button class="more" type="button" data-nav="shop">View all 35 →</button>
         </div>
         <div class="p-grid" id="featuredGrid"></div>
@@ -118,7 +179,11 @@
 
       <section class="block wrap">
         <div class="sec-head">
-          <div><h2>Everyday Essentials</h2><p>Kitchen and household staples for daily life.</p></div>
+          <div>
+            <span class="sec-eyebrow">Home &amp; Kitchen</span>
+            <h2>Kitchen &amp; Everyday Essentials</h2>
+            <p>Kitchen and household staples crafted for calm, practical daily routines.</p>
+          </div>
           <button class="more" type="button" data-cat-link="kitchen">Shop Home &amp; Kitchen →</button>
         </div>
         <div class="p-grid" id="essGrid"></div>
@@ -126,7 +191,11 @@
 
       <section class="block wrap">
         <div class="sec-head">
-          <div><h2>Organise Your Space</h2><p>Storage and desk solutions that make room to breathe.</p></div>
+          <div>
+            <span class="sec-eyebrow">Storage &amp; Workspace</span>
+            <h2>Organise Your Space</h2>
+            <p>Storage and office solutions that bring effortless order to every room and desk.</p>
+          </div>
           <button class="more" type="button" data-cat-link="storage">Shop Organisation &amp; Storage →</button>
         </div>
         <div class="p-grid" id="orgGrid"></div>
@@ -134,28 +203,38 @@
 
       <section class="block wrap">
         <div class="sec-head">
-          <div><h2>Outdoor Living</h2><p>Practical picks for gardens, patios and paths.</p></div>
+          <div>
+            <span class="sec-eyebrow">Garden &amp; Outdoor</span>
+            <h2>Outdoor Living</h2>
+            <p>Dependable picks for British gardens, patios, paths and potting benches.</p>
+          </div>
           <button class="more" type="button" data-cat-link="garden">Shop Garden &amp; Outdoor →</button>
         </div>
         <div class="p-grid" id="gardenGrid"></div>
       </section>
 
       <section class="block wrap">
-        <div class="sec-head"><div><h2>Why Shop with ALFROR</h2></div></div>
+        <div class="sec-head">
+          <div>
+            <span class="sec-eyebrow">Our Approach</span>
+            <h2>Why Shop with ALFROR</h2>
+          </div>
+        </div>
         <div class="why">
-          <div class="w reveal"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg></div><h3>One store, seven departments</h3><p>Kitchen, storage, garden, office and more — no hopping between specialist shops for everyday basics.</p></div>
-          <div class="w reveal"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Honest catalogue status</h3><p>Products are labelled Coming Soon until stock and GBP pricing are verified. No invented prices, ratings or stock counts.</p></div>
-          <div class="w reveal"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg></div><h3>Real people, direct contact</h3><p>Reach ALFROR LTD directly at alfrorltd@gmail.com or +44 7482 789768 — no ticket black holes.</p></div>
-          <div class="w reveal"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div><h3>Launching carefully</h3><p>Delivery, returns and payment options will only be published once they are confirmed — so what you read is what you get.</p></div>
+          <div class="w glass-layered reveal"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg></div><h3>One store, seven departments</h3><p>Kitchen, storage, garden, office and more — no hopping between specialist shops for everyday basics.</p></div>
+          <div class="w glass-layered reveal"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Honest catalogue status</h3><p>Products are labelled Coming Soon until stock and GBP pricing are verified. No invented prices, ratings or stock counts.</p></div>
+          <div class="w glass-layered reveal"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg></div><h3>Real people, direct contact</h3><p>Reach ALFROR LTD directly at alfrorltd@gmail.com or +44 7482 789768 — no ticket black holes.</p></div>
+          <div class="w glass-layered reveal"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div><h3>Launching carefully</h3><p>Delivery, returns and payment options will only be published once they are confirmed — so what you read is what you get.</p></div>
         </div>
       </section>
 
       <section class="block wrap">
-        <div class="banner reveal">
+        <div class="banner glass-dark reveal">
           <div>
+            <span class="banner-kicker">Launch Dispatch Alerts</span>
             <h2>Be first to know when we launch</h2>
-            <p>Join the launch list and we will email you when the first departments open for ordering — with confirmed prices.</p>
-            <p class="note">One launch email. No spam, no pre-ticked boxes, unsubscribe any time.</p>
+            <p>Join the launch list and we will email you when the first departments open for ordering — with confirmed GBP prices.</p>
+            <p class="note">One launch email via your email client. No spam, no pre-ticked boxes, unsubscribe any time.</p>
           </div>
           <form id="launchForm" novalidate>
             <input type="email" id="launchEmail" placeholder="Your email address" aria-label="Email address" required />
@@ -165,7 +244,13 @@
       </section>
 
       <section class="block wrap">
-        <div class="sec-head"><div><h2>Common Questions</h2></div><button class="more" type="button" data-nav="faq">Full FAQ →</button></div>
+        <div class="sec-head">
+          <div>
+            <span class="sec-eyebrow">Support</span>
+            <h2>Common Questions</h2>
+          </div>
+          <button class="more" type="button" data-nav="faq">Full FAQ →</button>
+        </div>
         <div id="faqPreview"></div>
       </section>
     </div>
@@ -181,6 +266,7 @@
         <div class="toolbar" id="filterChips" role="group" aria-label="Filter by category"></div>
         <div class="toolbar">
           <span class="result-n" id="resultN"></span>
+          <button class="chip clear-query glass-liquid" type="button" id="clearQueryBtn" hidden>Clear search ✕</button>
           <select id="sortSel" aria-label="Sort products">
             <option value="featured">Sort: Featured</option>
             <option value="az">Name A–Z</option>
@@ -189,7 +275,7 @@
           </select>
         </div>
         <div class="p-grid" id="shopGrid"></div>
-        <div class="empty" id="shopEmpty" hidden>
+        <div class="empty glass-layered" id="shopEmpty" hidden>
           <h3 id="emptyTitle">No products match your search</h3>
           <p id="emptyText">Try a different word — for example “storage”, “notebook” or “garden” — or browse a category above.</p>
           <button class="btn btn-navy" type="button" id="clearSearch">Clear search &amp; filters</button>
@@ -204,9 +290,9 @@
           <div class="crumb"><button type="button" data-nav="home">Home</button> / Checkout</div>
           <h1>Checkout</h1>
         </div>
-        <div class="demo-note"><strong>Demo mode:</strong> ALFROR is in pre-launch. This checkout does not take payment and no card details are requested. Submitting creates an order enquiry — we reply by email with confirmed prices, delivery options and a secure payment link once ordering opens.</div>
+        <div class="demo-note glass-layered"><strong>Demo mode:</strong> ALFROR is in pre-launch. This checkout does not take payment and no card details are requested. Submitting creates an order enquiry — we reply by email with confirmed prices, delivery options and a secure payment link once ordering opens.</div>
         <div class="two-col" id="coGrid">
-          <form class="form-card" id="coForm" novalidate>
+          <form class="form-card glass-layered" id="coForm" novalidate>
             <h2 class="form-title">Your details</h2>
             <div class="fgrid">
               <div><label class="fl" for="coName">Full name *</label><input class="fi" id="coName" autocomplete="name" required /></div>
@@ -221,13 +307,13 @@
             <button class="btn btn-primary btn-full" type="submit">Submit Order Enquiry</button>
             <p class="hint">By submitting you agree to be contacted about this enquiry. No payment is taken at this stage.</p>
           </form>
-          <div class="form-card">
+          <div class="form-card glass-layered">
             <h2 class="form-title sm">Your basket</h2>
             <div id="coItems"></div>
             <p class="co-footnote">Prices and delivery charges are confirmed by email before payment — nothing is charged today.</p>
           </div>
         </div>
-        <div class="form-card co-done" id="coDone" hidden></div>
+        <div class="form-card glass-layered co-done" id="coDone" hidden></div>
       </div>
     </div>
 
@@ -235,7 +321,7 @@
     <div class="view" id="view-about">
       <div class="wrap">
         <div class="page-head"><div class="crumb"><button type="button" data-nav="home">Home</button> / About</div><h1>About ALFROR LTD</h1></div>
-        <div class="doc">
+        <div class="doc glass-layered">
           <p><strong class="ink">ALFROR LTD</strong> is a UK online retailer built around a simple idea: the everyday things that make a home run, a desk work and a garden grow should be easy to find in one place — clearly described, fairly priced and honestly presented.</p>
           <h2>What we sell</h2>
           <p>Our launch range spans seven departments: Home &amp; Kitchen, Organisation &amp; Storage, Household &amp; Lifestyle, Garden &amp; Outdoor, Office &amp; Stationery, Electronics &amp; Accessories, and Personal &amp; Everyday accessories. Each department starts with a focused set of practical products, chosen for usefulness rather than novelty.</p>
@@ -252,14 +338,14 @@
       <div class="wrap">
         <div class="page-head"><div class="crumb"><button type="button" data-nav="home">Home</button> / Contact</div><h1>Contact Us</h1><p>Questions about a product, the launch, or an enquiry? Send a message and ALFROR LTD will reply by email.</p></div>
         <div class="contact-grid" id="contactGrid">
-          <div class="form-card">
+          <div class="form-card glass-layered">
             <h2 class="form-title sm">Direct details</h2>
             <p class="ct-row"><strong>Email:</strong><br /><a href="mailto:alfrorltd@gmail.com">alfrorltd@gmail.com</a></p>
             <p class="ct-row"><strong>Phone:</strong><br /><a href="tel:+447482789768">+44 7482 789768</a></p>
             <p class="ct-row"><strong>Website:</strong><br />alfror.com</p>
             <p class="ct-row muted-sm">Company: ALFROR LTD (United Kingdom)</p>
           </div>
-          <form class="form-card" id="contactForm" novalidate>
+          <form class="form-card glass-layered" id="contactForm" novalidate>
             <div class="fgrid">
               <div><label class="fl" for="ctName">Your name *</label><input class="fi" id="ctName" required /></div>
               <div><label class="fl" for="ctEmail">Your email *</label><input class="fi" id="ctEmail" type="email" required /></div>
@@ -287,7 +373,7 @@
     <div class="view" id="view-policy">
       <div class="wrap">
         <div class="page-head"><div class="crumb"><button type="button" data-nav="home">Home</button> / <span id="polCrumb">Policy</span></div><h1 id="polTitle">Policy</h1></div>
-        <div class="doc" id="polBody"></div>
+        <div class="doc glass-layered" id="polBody"></div>
       </div>
     </div>
   </main>
@@ -296,23 +382,23 @@
     <div class="wrap">
       <div class="cols">
         <div>
-          <span class="logo-chip"><img src="assets/images/brand/alfror-logo.png" alt="ALFROR LTD logo" /></span>
+          <span class="logo-chip"><img src="assets/images/brand/alfror-logo-320w.webp" width="85" height="58" loading="lazy" alt="ALFROR LTD logo" /></span>
           <p class="foot-blurb">Home, office &amp; everyday essentials from one UK store — seven departments, honestly presented.</p>
           <p class="foot-contact">Email: <a href="mailto:alfrorltd@gmail.com">alfrorltd@gmail.com</a><br />Phone: <a href="tel:+447482789768">+44 7482 789768</a><br />Web: alfror.com</p>
         </div>
         <div>
-          <h4>Shop</h4>
+          <h2 class="foot-heading">Shop</h2>
           <div id="footCats"></div>
         </div>
         <div>
-          <h4>Company</h4>
+          <h2 class="foot-heading">Company</h2>
           <button class="flink" type="button" data-nav="about">About ALFROR LTD</button>
           <button class="flink" type="button" data-nav="contact">Contact Us</button>
           <button class="flink" type="button" data-nav="faq">FAQ</button>
           <button class="flink" type="button" data-nav="shop">Shop All</button>
         </div>
         <div>
-          <h4>Help &amp; Policies</h4>
+          <h2 class="foot-heading">Help &amp; Policies</h2>
           <button class="flink" type="button" data-pol="shipping">Shipping &amp; Delivery</button>
           <button class="flink" type="button" data-pol="returns">Returns &amp; Refunds</button>
           <button class="flink" type="button" data-pol="privacy">Privacy Policy</button>
@@ -329,8 +415,8 @@
   <!-- Product modal -->
   <div class="modal" id="pModal" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Product details">
     <div class="scrim" data-close-modal></div>
-    <div class="sheet">
-      <button class="x" type="button" data-close-modal aria-label="Close">✕</button>
+    <div class="sheet glass-frosted">
+      <button class="x glass-liquid" type="button" data-close-modal aria-label="Close">✕</button>
       <div class="pd" id="pdBody"></div>
       <h3 class="related-head">You may also like</h3>
       <div class="p-grid related-grid" id="pdRelated"></div>
@@ -340,12 +426,12 @@
   <!-- Basket drawer -->
   <div class="bdrawer" id="bDrawer" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Your basket">
     <div class="scrim" data-close-basket></div>
-    <div class="panel">
+    <div class="panel glass-frosted">
       <div class="bdrawer-head">
         <h2>Your Basket</h2>
-        <button class="x static" type="button" data-close-basket aria-label="Close basket">✕</button>
+        <button class="x static glass-liquid" type="button" data-close-basket aria-label="Close basket">✕</button>
       </div>
-      <div class="demo-note">Pre-launch basket: reserve items now — prices are confirmed by email before any payment.</div>
+      <div class="demo-note glass-layered">Pre-launch basket: reserve items now — prices are confirmed by email before any payment.</div>
       <div id="bItems" class="bdrawer-items"></div>
       <div id="bFoot">
         <button class="btn btn-primary btn-full" id="toCheckout" type="button">Continue to Checkout</button>
@@ -354,6 +440,6 @@
     </div>
   </div>
 
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="toast glass-dark" id="toast" role="status" aria-live="polite"></div>
 </body>
 </html>

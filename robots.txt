@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://alfror.com/sitemap.xml
+Sitemap: https://www.alfror.com/sitemap.xml
