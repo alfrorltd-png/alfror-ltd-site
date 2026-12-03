@@ -474,6 +474,7 @@ header.site {
 
 nav.cats {
   border-top: 1px solid var(--line);
+  min-height: 40px;
 }
 
 .wrap-nav {

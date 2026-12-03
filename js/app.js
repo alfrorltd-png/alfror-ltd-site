@@ -578,11 +578,12 @@
   }
 
   function show(view, skipHash) {
+    var changed = state.view !== view;
     state.view = view;
     document.querySelectorAll('.view').forEach(function (v) { v.classList.remove('on'); });
     var target = document.getElementById('view-' + view) || document.getElementById('view-home');
     target.classList.add('on');
-    if (window.scrollY > 0) window.scrollTo({ top: 0 });
+    if (changed) window.scrollTo({ top: 0 });
     if (view === 'shop') renderShop();
     if (view === 'checkout') renderCheckout();
     syncActiveNav();
@@ -825,7 +826,8 @@
       '<button type="button" data-navlink="about">About Us</button>' +
       '<button type="button" data-navlink="contact">Contact</button>';
 
-    document.getElementById('catNav').innerHTML = navHTML;
+    var catNavEl = document.getElementById('catNav');
+    if (!catNavEl.children.length) catNavEl.innerHTML = navHTML;
     document.getElementById('drawerLinks').innerHTML = navHTML.replace(/data-navlink/g, 'data-dlink').replace(/<button /g, '<button class="link" ');
     document.getElementById('footCats').innerHTML =
       CATS.map(function (c) { return '<button class="flink" type="button" data-cat-link="' + esc(c.id) + '">' + esc(c.name) + '</button>'; }).join('') +
