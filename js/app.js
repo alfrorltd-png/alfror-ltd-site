@@ -1022,9 +1022,9 @@
 
       var coDone = document.getElementById('coDone');
       coDone.innerHTML =
-        '<h2>Thank you — enquiry received</h2>' +
-        '<p>Your reference is <strong class="ref" id="coRef">' + esc(ref) + '</strong>. We have prepared an email with your enquiry details — if it did not open automatically, use the button below. ALFROR LTD will reply with confirmed prices and next steps.</p>' +
-        '<button class="btn btn-navy" type="button" id="coMailBtn">Send enquiry by email</button>' +
+        '<h2>Email enquiry prepared</h2>' +
+        '<p>Reference: <strong class="ref" id="coRef">' + esc(ref) + '</strong>. Your email app should open with the enquiry. ALFROR has not received it yet: press Send in your email app to send it. Your basket remains in this browser tab during this session.</p>' +
+        '<button class="btn btn-navy" type="button" id="coMailBtn">Open email draft again</button>' +
         '<button class="btn btn-ghost btn-ml" type="button" data-nav="shop">Continue browsing</button>';
       bindNav(coDone);
       document.getElementById('coMailBtn').addEventListener('click', function () {
@@ -1033,11 +1033,6 @@
 
       document.getElementById('coGrid').style.display = 'none';
       coDone.hidden = false;
-      state.basket = {};
-      saveTabState();
-      renderCounts();
-      renderBasket();
-      refreshAddButtons();
       window.location.href = lastMail;
     });
 
